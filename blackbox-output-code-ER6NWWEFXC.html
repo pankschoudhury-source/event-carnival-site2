@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Carnival</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-inter">
+    <header class="p-6 bg-gradient-to-r from-teal-400 to-blue-500 text-white shadow-lg">
+        <h1 class="text-3xl font-bold">Event Carnival</h1>
+        <div class="mt-4 flex flex-wrap gap-3">
+            <select id="place" class="p-3 bg-white text-gray-800 rounded-lg shadow"><option>Select Place</option></select>
+            <input type="date" id="date" class="p-3 bg-white text-gray-800 rounded-lg shadow">
+            <select id="category" class="p-3 bg-white text-gray-800 rounded-lg shadow"><option>All</option><option>Concert</option><option>Festival</option></select>
+            <button id="search" class="p-3 bg-teal-600 text-white rounded-lg hover:bg-teal-700 shadow">Search</button>
+        </div>
+    </header>
+    <div class="flex min-h-screen">
+        <main class="flex-1 p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="events"></main>
+        <aside class="w-80 p-6 bg-white shadow-lg">
+            <h2 class="text-xl font-semibold mb-4 text-teal-600">Top 5 Ongoing</h2>
+            <ul id="ongoing" class="space-y-3"></ul>
+            <h2 class="text-xl font-semibold mt-6 mb-4 text-teal-600">Upcoming</h2>
+            <ul id="upcoming" class="space-y-3"></ul>
+        </aside>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

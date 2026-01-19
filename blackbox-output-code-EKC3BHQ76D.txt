@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "name": "Rock Concert",
+        "category": "Concert",
+        "place": "Delhi",
+        "date": "2023-10-15",
+        "duration": "3 hours",
+        "timing": "8 PM",
+        "price": "₹500",
+        "inclusions": ["Drinks", "Merch"],
+        "likes": 120,
+        "image": "https://via.placeholder.com/300x200?text=Concert"
+    },
+    {
+        "id": 2,
+        "name": "Durga Puja Festival",
+        "category": "Festival",
+        "place": "Kolkata",
+        "date": "2023-10-20",
+        "duration": "5 days",
+        "timing": "All day",
+        "price": "Free",
+        "inclusions": ["Cultural Shows", "Food"],
+        "likes": 200,
+        "image": "https://via.placeholder.com/300x200?text=Festival"
+    }
+    // Add more...
+]
